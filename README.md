@@ -2,8 +2,7 @@
 
 Aplikasi Flutter untuk Android dan Chrome web yang mencatat kehadiran dan tugas
 kuliah hybrid secara offline-first. Proyek UTS Pemrograman Bergerak, Universitas
-Siber Asia. Dokumentasi lengkap ada di `../README.md`, `../CLAUDE.md`, dan
-`../docs/laporan-uts.md`.
+Siber Asia.
 
 ## Fitur
 
@@ -28,7 +27,7 @@ Siber Asia. Dokumentasi lengkap ada di `../README.md`, `../CLAUDE.md`, dan
   (skema dan RLS ada di `../docs/lampiran/supabase-schema.sql`; Project URL dan
   Publishable Key disimpan statis di `lib/core/app_config.dart`) serta privasi
   dan mode simulasi offline di Pengaturan; fungsi kendali data tetap tersedia di
-`AppState` tanpa card khusus di UI.
+  `AppState` tanpa card khusus di UI.
 - Privasi: tanpa akun atau login, izin Android hanya `INTERNET`, ekspor JSON,
   hapus semua data, dan mode simulasi offline untuk pengujian.
 
